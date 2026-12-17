@@ -1,0 +1,52 @@
+project:
+  type: website
+  render:
+    - "./contents/*.qmd"
+    - "index.qmd"
+
+website:
+  search:
+    location: sidebar
+    type: textbox
+  title: "Engineering Guide"
+
+  navbar:
+    background: primary # Optional: styles the bar
+    left:
+      - text: "Cheat Sheets"
+        href: https://moritzguck.github.io/Code-Cheatsheets/
+      - text: "ML"
+        href: https://ml-reference.net
+      - text: "Engineering"
+        href: index.qmd
+      - text: "Blog"
+        href: coming_soon.qmd
+
+  sidebar:
+    contents: auto
+    tools:
+      - icon: github
+        href: https://github.com/MoritzGuck/Code-Cheatsheets # TODO: Change this
+    collapse-level: 3
+  favicon: assets/favicon.svg
+  llms-txt: true
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    respect-user-color-scheme: true
+    css: styles.css
+    search: true
+    toc: true
+    toc-location: right
+    code-fold: true
+    code-summary: "Show the code"
+    code-overflow: wrap
+    linestretch: 1.0
+    link-external-icon: true
+    link-external-newwindow: true
+    link-external-filter: ^(?:http:|https:)\/\/moritzguck\.github\.io
+    mermaid:
+      theme: default
