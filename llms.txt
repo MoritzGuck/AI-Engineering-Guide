@@ -2,4 +2,4 @@
 
 ## Pages
 
-- [Engineering Guide](index.llms.md)
+- [Engineering Guide](https://MoritzGuck.github.io/AI-Engineering-Guide/index.llms.md)
