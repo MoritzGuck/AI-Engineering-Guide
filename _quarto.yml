@@ -11,7 +11,8 @@ website:
   title: "Engineering Guide"
 
   navbar:
-    background: primary # Optional: styles the bar
+    background: "#436eae" # Optional: styles the bar
+    logo: assets/favicon.svg
     left:
       - text: "Cheat Sheets"
         href: https://moritzguck.github.io/Code-Cheatsheets/
